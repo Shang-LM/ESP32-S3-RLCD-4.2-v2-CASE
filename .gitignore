@@ -14,3 +14,6 @@ desktop.ini
 *.gcode.bak
 *.3mf.bak
 *.stl.bak
+
+# Local workspace notes
+.workbuddy/
