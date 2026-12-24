@@ -76,6 +76,14 @@ ESP32-S3-RLCD-4.2 V2 外壳 / Case
 > 注：CC BY-NC 4.0 并非 OSI 定义的「开源软件许可证」，因其明确限制商业使用；完整法律条款以 [`LICENSE`](LICENSE) 为准。
 > Waveshare、ESP32 等商标归各自所有者所有，本项目与其无关联；使用前请查阅官方硬件文档确认接口与尺寸。
 
+## 赞赏 / Donate
+
+如果这个项目帮到了你，欢迎通过微信赞赏码请作者喝杯咖啡（完全自愿，金额不限）：
+
+<img src="images/donate-wechat.jpg" width="220" alt="微信赞赏码 / WeChat Donate QR Code">
+
+> 赞赏属于自愿赠与，不构成任何商业授权；本项目仍按 [CC BY-NC 4.0](LICENSE) 提供，打赏不换取商用许可。
+
 ## 说明 / Notes
 
 - 本模型为第三方 DIY 外壳，仅包含前后盖打印件，不含电路板、屏幕及任何电子元件。
