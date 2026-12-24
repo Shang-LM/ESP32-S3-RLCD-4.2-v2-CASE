@@ -9,9 +9,9 @@ A snap-fit two-piece 3D-printable enclosure for the **Waveshare ESP32-S3-RLCD-4.
 
 ## 实物展示 / Gallery
 
-| 正面 / Front | 背面与支架 / Back & Stand | USB-C 开口 / USB-C Cutout |
-| :---: | :---: | :---: |
-| ![正面](images/01-front.jpg) | ![背面与支架](images/03-back-stand.jpg) | ![USB-C 开口](images/02-usb-c.jpg) |
+| 正面 / Front | 背面与支架 / Back & Stand |
+| :---: | :---: |
+| ![正面](images/01-front.jpg) | ![背面与支架](images/03-back-stand.jpg) |
 
 更多角度见 [`images/`](images/)（按键侧、侧边厚度等实物照片）。
 
