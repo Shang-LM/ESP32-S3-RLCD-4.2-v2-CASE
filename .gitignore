@@ -1,0 +1,16 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / backup files
+*~
+*.bak
+*.swp
+*.tmp
+
+# Slicer / CAD temporary outputs
+*.gcode
+*.gcode.bak
+*.3mf.bak
+*.stl.bak
